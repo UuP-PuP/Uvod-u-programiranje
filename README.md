@@ -9,6 +9,10 @@ Sve povratne informacije, uključujući uočene greške i prijedloge za poboljš
 
 ## Povijest izmjena
 
+**23.12.2026.**
+
+- dodana su deveto, deseto i jedanaesto poglavlje (Funkcije, Rekurzije, Stringovi) te kodovi zadataka iz devetog i desetog poglavlja.
+
 **13.11.2026.**
 
 - u osmo poglavlje dodana su četiri zadatka (zadaci s višedimenzionalnim nizovima)
